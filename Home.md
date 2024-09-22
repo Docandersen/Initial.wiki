@@ -1,0 +1,2 @@
+Welcome to the Initial wiki!
+This is the initial code for the AURA training module. Please note all of these are focused on AI training. THe AURA model can be used for any training AI just happens to be the one needed right now!
